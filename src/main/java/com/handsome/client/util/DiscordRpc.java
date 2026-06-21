@@ -1,0 +1,1 @@
+package com.handsome.client.util; public final class DiscordRpc { private DiscordRpc(){} public static void start(){System.out.println("Handsome Client Discord RPC placeholder active");} public static void stop(){} }

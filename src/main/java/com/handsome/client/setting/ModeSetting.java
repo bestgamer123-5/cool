@@ -1,0 +1,1 @@
+package com.handsome.client.setting; public final class ModeSetting extends Setting<String>{ public final String[] modes; public ModeSetting(String n,String v,String... modes){super(n,v);this.modes=modes;} }

@@ -1,0 +1,1 @@
+package com.handsome.client.event; import java.util.*; public final class EventBus { private final List<Object> listeners=new ArrayList<Object>(); public void subscribe(Object o){listeners.add(o);} public List<Object> listeners(){return Collections.unmodifiableList(listeners);} }

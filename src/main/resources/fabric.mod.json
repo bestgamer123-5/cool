@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "handsomeclient",
+  "version": "${version}",
+  "name": "Handsome Client",
+  "description": "A premium dark purple PvP utility client for Legacy Fabric 1.8.9.",
+  "authors": ["Handsome Client Team"],
+  "contact": { "homepage": "https://example.invalid/handsomeclient" },
+  "license": "MIT",
+  "icon": "assets/handsomeclient/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.handsome.client.HandsomeClient"] },
+  "mixins": ["handsomeclient.mixins.json"],
+  "depends": { "fabricloader": ">=0.14.0", "minecraft": "1.8.9" }
+}

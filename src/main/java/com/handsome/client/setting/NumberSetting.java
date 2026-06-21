@@ -1,0 +1,1 @@
+package com.handsome.client.setting; public final class NumberSetting extends Setting<Double>{ public final double min,max,step; public NumberSetting(String n,double v,double min,double max,double step){super(n,v);this.min=min;this.max=max;this.step=step;} public void set(Double v){super.set(Math.max(min,Math.min(max,v)));}}
